@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./public/favicon.svg" width="80" alt="KarenBench logo" />
+  <img src="./public/karenbench-logo.jpg" width="120" alt="KarenBench logo" />
 </p>
 
 <h1 align="center">KarenBench</h1>
