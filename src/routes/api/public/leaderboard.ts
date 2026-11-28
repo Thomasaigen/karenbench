@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { getPublicData } from '@/lib/karenbench/evaluation.functions';
+export const Route=createFileRoute('/api/public/leaderboard')({server:{handlers:{GET:async()=>{try{const data=await getPublicData();return Response.json({version:'kb-0.1',models:data.models,evaluations:data.evaluations},{headers:{'Cache-Control':'public, max-age=30'}});}catch{return Response.json({error:'Public benchmark data unavailable'},{status:503});}}}}});
